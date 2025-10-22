@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(236, 213, 217);
+    text-align: center;
+
+}
+
+h1{
+    border-style: dotted;
+    display: inline-block; /* Permite que a borda envolva apenas o texto */
+    text-align: center;
+    border-color:  palevioletred;
+    padding: 10px; /* Adiciona espaço entre o texto e a borda */
+}
+
+table{
+background-color: rgb(243, 146, 162);
+width: 70%;
+margin: auto;
+}
+
+/* th, td {
+    background-color: pink;
+    text-align: center;
+    height: 30px;
+} */
+
+
+tr:nth-of-type(2n ){  /*aplica as condições a cada "n" linhas */
+    background-color: pink;
+}
+
+th{
+    background-color: rgb(185, 65, 85);
+}
+
+
+@media (max-width:600px){
+    th{
+        display: none;
+    }
+
+    td{
+        display: none;
+    }
+}
